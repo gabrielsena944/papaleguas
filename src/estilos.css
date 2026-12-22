@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@theme {
+  --color-carvao: #0e0b0a; --color-brasa: #a81d1a; --color-brasa-clara: #d0342c;
+  --color-ouro: #d9ae5b; --color-areia: #f4ead9;
+}
+html { scrollbar-color: #5b3a29 #0e0b0a; }
+body { background: #0e0b0a; color: #f4ead9; font-family: "Inter", system-ui, sans-serif; }
+input { color-scheme: dark; }
+.titulo { font-family: "Playfair Display", Georgia, serif; font-weight: 800; }
+.logo { background: linear-gradient(180deg, #f8e2a6, #d9ae5b 55%, #9a6f2a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.madeira { background-color: #24150e; background-image: repeating-linear-gradient(90deg, #0006 0 2px, transparent 2px 140px), repeating-linear-gradient(178deg, #ffffff05 0 3px, #0000 3px 11px, #0003 11px 13px, #0000 13px 23px); }
+.revelar { transition: opacity .8s, transform .8s; }
+.revelar.oculto:not(.visivel) { opacity: 0; transform: translateY(30px); }
+.entrada { animation: subir 1s ease-out both; }
+@keyframes subir { from { opacity: 0; transform: translateY(24px); } }
+.faiscas i { position: absolute; bottom: -8px; width: 4px; height: 4px; border-radius: 9px; background: #f7a23b; opacity: 0; animation: voar linear infinite; }
+@keyframes voar { 10% { opacity: .9; } to { transform: translate(30px, -70vh); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

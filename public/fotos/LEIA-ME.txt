@@ -1,0 +1,1 @@
+Coloque aqui as fotos reais e informe os caminhos em src/dados.ts.
